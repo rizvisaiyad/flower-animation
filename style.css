@@ -1,0 +1,158 @@
+.parent{
+    width: 500px;
+    height: 500px;
+    margin: 150px auto;
+    position: relative;
+    animation: fa 2s linear 0s infinite ;
+}
+@keyframes fa {
+    0%{
+        transform: rotateZ(0deg);
+    }
+    100%{
+        transform: rotateZ(359deg);
+    }
+}
+.parent > div{
+    position: absolute;
+    left: 0px;
+    top: 0px;
+}
+.common{
+    width: 250px;
+    height: 250px;
+    
+    border-bottom-left-radius: 250px;
+    border-top-right-radius: 250px;
+    
+    opacity: 0.5;
+    transform-origin: right bottom;
+}
+.leaf1{
+    background: orange;
+    transform: rotateZ(0deg);
+}
+.leaf2{
+    background: blue;
+    transform: rotateZ(11.25deg);
+}
+.leaf3{
+    background: purple;
+    transform: rotateZ(23deg);
+}
+.leaf4{
+    background: blueviolet;
+    transform: rotateZ(33.5deg);
+}
+.leaf5{
+    background: cornflowerblue;
+    transform: rotateZ(45deg);
+}
+.leaf6{
+    background: darkmagenta;
+    transform: rotateZ(56.25deg);
+}
+.leaf7{
+    background: darkorchid;
+    transform: rotateZ(67.5deg);
+}
+.leaf8{
+    background: darkslateblue;
+    transform: rotateZ(78.75deg);
+}
+.leaf9{
+    background: darkturquoise;
+    transform: rotateZ(89deg);
+}
+.leaf10{
+    background: deepPink;
+    transform: rotateZ(101.25deg);
+}
+.leaf11{
+    background: forestgreen;
+    transform: rotateZ(112.5deg);
+}
+.leaf12{
+    background: aqua;
+    transform: rotateZ(123.75deg);
+}
+.leaf13{
+    background: Chartreuse;
+    transform: rotateZ(135deg);
+}
+.leaf14{
+    background: CornflowerBlue;
+    transform: rotateZ(146.25deg);
+}
+.leaf15{
+    background: Coral;
+    transform: rotateZ(157.5deg);
+}
+.leaf16{
+    background: DarkGoldenRod;
+    transform: rotateZ(168.75deg);
+}
+.leaf17{
+    background: DarkGrey;
+    transform: rotateZ(180deg);
+}
+.leaf18{
+    background: DarkGreen;
+    transform: rotateZ(191.25deg);
+}
+.leaf19{
+    background: DarkOrange;
+    transform: rotateZ(202.5deg);
+} 
+.leaf20{
+    background: DeepSkyBlue;
+    transform: rotateZ(213.75deg);
+} 
+.leaf21{
+    background: DarkViolet;
+    transform: rotateZ(225deg);
+} 
+.leaf22{
+    background: FireBrick;
+    transform: rotateZ(236.25deg);
+} 
+.leaf23{
+    background: ForestGreen;
+    transform: rotateZ(247.5deg);
+} 
+.leaf24{
+    background: Gainsboro;
+    transform: rotateZ(258.75deg);
+}
+.leaf25{
+    background: GoldenRod;
+    transform: rotateZ(270deg);
+} 
+.leaf26{
+    background: GreenYellow;
+    transform: rotateZ(281.25deg);
+} 
+.leaf27{
+    background: Indigo;
+    transform: rotateZ(292.5deg);
+} 
+.leaf28{
+    background: Khaki;
+    transform: rotateZ(303.75deg);
+} 
+.leaf29{
+    background: LawnGreen;
+    transform: rotateZ(315deg);
+} 
+.leaf30{
+    background: LightSeaGreen;
+    transform: rotateZ(326.25deg);
+} 
+.leaf31{
+    background: LightSlateGrey;
+    transform: rotateZ(337.5deg);
+} 
+.leaf32{
+    background: Lime;
+    transform: rotateZ(348.75deg);
+} 
